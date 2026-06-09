@@ -1,0 +1,6 @@
+{
+  "name": "WeClanCars UK",
+  "description": "Premium Car Detailing That Brings Back Showroom Shine. Professional car care services designed to restore, protect, and enhance your vehicle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
